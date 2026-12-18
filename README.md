@@ -45,11 +45,11 @@ Here's the images!
 
 **The Schematic**
 
-<img width="563" height="699" alt="Screenshot 2026-12-17 at 4 26 42 PM" src="https://github.com/user-attachments/assets/c6d297dd-ffe0-4b02-978e-b74608af3c54" />
+<img width="568" height="560" alt="Screenshot 2026-12-17 at 4 24 37 PM" src="https://github.com/user-attachments/assets/70ece32d-85cd-4e2a-a791-6c93685c6c88" />
 
 **The PCB**
 
-<img width="568" height="560" alt="Screenshot 2026-12-17 at 4 24 37 PM" src="https://github.com/user-attachments/assets/70ece32d-85cd-4e2a-a791-6c93685c6c88" />
+<img width="563" height="699" alt="Screenshot 2026-12-17 at 4 26 42 PM" src="https://github.com/user-attachments/assets/c6d297dd-ffe0-4b02-978e-b74608af3c54" />
 
 **The 3D Renders Of The PCB**
 
