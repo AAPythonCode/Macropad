@@ -1,4 +1,3 @@
-<img width="582" height="578" alt="Screenshot 2026-12-17 at 4 24 17 PM" src="https://github.com/user-attachments/assets/fec409bc-500e-4a13-b073-d1227f6974ca" />
 # Macropad V1
 ### A message from the author before we begin
 
