@@ -1,3 +1,4 @@
+<img width="582" height="578" alt="Screenshot 2026-12-17 at 4 24 17 PM" src="https://github.com/user-attachments/assets/fec409bc-500e-4a13-b073-d1227f6974ca" />
 # Macropad V1
 ### A message from the author before we begin
 
@@ -45,12 +46,13 @@ Here's the images!
 
 **The Schematic**
 
-<img width="890" height="862" alt="Screenshot 2026-11-16 at 6 17 23 PM" src="https://github.com/user-attachments/assets/6deaeaec-6466-413a-994d-edcd3531fdfa" />
+<img width="563" height="699" alt="Screenshot 2026-12-17 at 4 26 42 PM" src="https://github.com/user-attachments/assets/c6d297dd-ffe0-4b02-978e-b74608af3c54" />
 
 **The PCB**
 
-<img width="491" height="689" alt="Screenshot 2026-11-16 at 6 27 14 PM" src="https://github.com/user-attachments/assets/f8cff0ab-0ca7-4330-92ca-d06b8d6bf954" />
+<img width="568" height="560" alt="Screenshot 2026-12-17 at 4 24 37 PM" src="https://github.com/user-attachments/assets/70ece32d-85cd-4e2a-a791-6c93685c6c88" />
 
-**The 3D Render Of The PCB**
+**The 3D Renders Of The PCB**
 
-<img width="872" height="932" alt="Screenshot 2026-11-16 at 6 19 38 PM" src="https://github.com/user-attachments/assets/f3addc8a-9b1b-4ef8-ac3c-1430210a50a6" />
+<img width="1264" height="937" alt="Screenshot 2026-12-17 at 4 25 53 PM" src="https://github.com/user-attachments/assets/3d9eac95-4279-4d30-9ca3-0ecbca60439c" />
+<img width="1220" height="913" alt="Screenshot 2026-12-17 at 4 27 07 PM" src="https://github.com/user-attachments/assets/6ac0521a-7605-4cbe-8152-dfcb9b5992e9" />
