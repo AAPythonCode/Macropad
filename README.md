@@ -20,11 +20,11 @@ Do it yourself (or admire the images below :)
 | Keycaps | AliExpress | $2.47 | [Link](https://shorturl.at/R5muk) |
 | Diodes | AliExpress | $1.56 | [Link](https://shorturl.at/MqbZW) |
 | OLED (0.91") | AliExpress | $3.38 | [Link](https://shorturl.at/dDBxE) |
-| Rotary Encoder | AliExpress | $2.89 | [Link](https://shorturl.at/HBawA) |
-|ESP32-C3 Super Mini | AliExpress | $2.69 | [Link](https://shorturl.at/nDMiV) |
-| PCB | Depends | $57.11 | N/A |
+| Rotary Encoder | AliExpress | $1.59 | [Link](https://shorturl.at/pack5) |
+| ESP32-C3 Super Mini | AliExpress | $2.69 | [Link](https://shorturl.at/nDMiV) |
+| PCB | Depends | $5.33 | N/A |
 
-### TOTAL COST (Shipping + Taxes) : $79.75 
+### TOTAL COST (Shipping + Taxes) : $24.09
 
 ### How do I make it?
 It's... actually pretty simple! You have to
