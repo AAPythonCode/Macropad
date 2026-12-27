@@ -35,7 +35,7 @@ It's... actually pretty simple! You have to
 > [!IMPORTANT]
 > Solder on the diodes with the anode (+) on the right hole and the cathode (-) on the left for each diode!
 - Put on the keycaps
-- Install the code from this repository onto the ESP32 using Arduino IDE (Here's the (install link)[https://downloads.arduino.cc/arduino-ide/arduino-ide_2.3.11_macOS_arm64.dmg] to install Arduino IDE.)
+- Install the code from this repository onto the ESP32 using Arduino IDE (Here's the [install link](https://downloads.arduino.cc/arduino-ide/arduino-ide_2.3.11_macOS_arm64.dmg) to install Arduino IDE.)
 > [!NOTE]
 > Feel free the change the code any way you like! This macropad is powered by a ESP32-C3, after all :)
 - You're done!
